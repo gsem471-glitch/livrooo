@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosso Livro ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ffd6e7,#ffc2d9);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.hearts{
+    position:fixed;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+}
+
+.heart{
+    position:absolute;
+    animation:float 8s linear forwards;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(110vh);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-100px);
+        opacity:0;
+    }
+}
+
+.book{
+    width:950px;
+    max-width:95%;
+    height:650px;
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+    position:relative;
+    z-index:10;
+}
+
+.page{
+    width:100%;
+    height:100%;
+    display:none;
+    animation:fade .6s;
+}
+
+.page.active{
+    display:flex;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateX(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+.left,.right{
+    width:50%;
+    padding:35px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.left{
+    background:#fff8fc;
+    border-right:2px solid #f5d3df;
+}
+
+.cover{
+    width:100%;
+    height:100%;
+    background:linear-gradient(135deg,#ff4f81,#ff9ec1);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.cover h1{
+    font-size:65px;
+}
+
+.cover p{
+    font-size:24px;
+    margin-top:20px;
+}
+
+h2{
+    color:#ff4f81;
+    margin-bottom:20px;
+}
+
+.text{
+    background:#fff0f6;
+    border:2px solid #ffb5cf;
+    border-radius:15px;
+    padding:20px;
+    line-height:1.8;
+    color:#ff4f81;
+    max-height:500px;
+    overflow:auto;
+}
+
+.controls{
+    position:absolute;
+    bottom:15px;
+    width:100%;
+    text-align:center;
+}
+
+button{
+    border:none;
+    background:#ff4f81;
+    color:white;
+    padding:12px 25px;
+    border-radius:30px;
+    margin:0 10px;
+    cursor:pointer;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.page-number{
+    position:absolute;
+    bottom:15px;
+    right:20px;
+    color:#999;
+}
+
+.final{
+    font-size:30px;
+    color:#ff4f81;
+    font-weight:bold;
+    line-height:1.8;
+}
+</style>
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="book">
+
+<!-- CAPA -->
+<div class="page active">
+<div class="cover">
+<h1>📖 Nosso Livro ❤️</h1>
+<p>Gustavo & Ana</p>
+<p>Uma história escrita com carinho</p>
+</div>
+</div>
+
+<!-- PAGINA 1 -->
+<div class="page">
+<div class="left">
+<h2>❤️ Como Tudo Começou</h2>
+<div class="text">
+Toda grande história tem um começo.
+E a minha favorita começou quando você apareceu na minha vida.
+
+Talvez você não tenha percebido naquele momento,
+mas aos poucos você foi ocupando um espaço enorme dentro de mim.
+
+As conversas começaram simples,
+os momentos pareciam comuns,
+mas com o tempo tudo ganhou um significado especial.
+
+Você se tornou alguém que eu queria ter por perto,
+alguém que conseguia melhorar meu dia apenas com uma mensagem.
+
+E foi assim,
+sem pressa,
+que uma das partes mais bonitas da minha história começou.
+</div>
+</div>
+
+<div class="right">
+<h2>🌸 Você</h2>
+<div class="text">
+Existem pessoas que passam pela nossa vida.
+
+E existem pessoas que deixam marcas.
+
+Você é uma dessas pessoas.
+
+Seu jeito,
+suas palavras,
+suas brincadeiras,
+seu carinho,
+tudo isso fez você se tornar alguém impossível de esquecer.
+
+Obrigado por existir.
+</div>
+</div>
+<span class="page-number">1</span>
+</div>
+
+<!-- PAGINA 2 -->
+<div class="page">
+<div class="left">
+<h2>🥰 Nossos Momentos</h2>
+<div class="text">
+Cada conversa se tornou uma lembrança.
+
+Cada risada virou um momento especial.
+
+Existem coisas que parecem pequenas,
+mas quando acontecem com alguém importante,
+acabam se tornando gigantes.
+
+As vezes nem percebemos,
+mas são justamente os momentos simples
+que ficam guardados para sempre.
+</div>
+</div>
+
+<div class="right">
+<h2>✨ Lembranças</h2>
+<div class="text">
+Eu gosto de lembrar das nossas conversas.
+
+Dos momentos engraçados.
+
+Das vezes que você me fez rir quando eu precisava.
+
+Das vezes que você apareceu exatamente quando eu precisava de alguém.
+
+Tudo isso faz parte de uma coleção de lembranças que eu guardo com muito carinho.
+</div>
+</div>
+<span class="page-number">2</span>
+</div>
+
+<!-- PAGINA 3 -->
+<div class="page">
+<div class="left">
+<h2>💌 Carta Especial</h2>
+<div class="text">
+Quero que você saiba que você é uma das pessoas mais importantes da minha vida.
+
+Mesmo quando eu não consigo demonstrar tudo da forma certa,
+isso não muda o quanto eu valorizo você.
+
+Obrigado por cada conversa.
+
+Obrigado por cada momento.
+
+Obrigado por cada sorriso.
+
+Obrigado por tudo.
+</div>
+</div>
+
+<div class="right">
+<h2>❤️ Gratidão</h2>
+<div class="text">
+A gratidão é uma das coisas mais bonitas que existem.
+
+E eu sou grato por você.
+
+Grato pelas memórias.
+
+Grato pelos momentos.
+
+Grato por todas as vezes que você conseguiu deixar meus dias mais felizes.
+</div>
+</div>
+<span class="page-number">3</span>
+</div>
+
+<!-- PAGINA 4 -->
+<div class="page">
+<div class="left">
+<h2>🌹 O Que Eu Admiro Em Você</h2>
+<div class="text">
+Eu admiro seu jeito.
+
+Admiro sua força.
+
+Admiro sua personalidade.
+
+Admiro a forma como você consegue ser especial sem precisar tentar.
+
+Você tem qualidades que fazem diferença na vida das pessoas ao seu redor.
+</div>
+</div>
+
+<div class="right">
+<h2>💖 Você É Especial</h2>
+<div class="text">
+Às vezes as pessoas não percebem o valor que possuem.
+
+Mas eu quero que você saiba:
+
+Você é importante.
+
+Você é especial.
+
+Você merece coisas boas.
+
+E merece ser feliz.
+</div>
+</div>
+<span class="page-number">4</span>
+</div>
+
+<!-- PAGINA 5 -->
+<div class="page">
+<div class="left">
+<h2>📖 Mais Uma Página</h2>
+<div class="text">
+Se eu pudesse escrever todas as coisas boas que penso sobre você,
+este livro teria centenas de páginas.
+
+Talvez milhares.
+
+Porque existem sentimentos que simplesmente não cabem em poucas palavras.
+</div>
+</div>
+
+<div class="right">
+<h2>✨ Para Sempre</h2>
+<div class="text">
+Algumas pessoas entram na nossa vida e mudam tudo.
+
+Você fez isso.
+
+E independentemente do que aconteça no futuro,
+as lembranças continuarão aqui.
+</div>
+</div>
+<span class="page-number">5</span>
+</div>
+
+<!-- PAGINA FINAL -->
+<div class="page">
+<div class="left">
+<h1>🎁 Surpresa Final</h1>
+</div>
+
+<div class="right">
+<div class="final">
+Obrigado por fazer parte da minha vida ❤️
+
+Obrigado pelas conversas ❤️
+
+Obrigado pelos momentos ❤️
+
+Obrigado por existir ❤️
+
+Você sempre terá um lugar especial no meu coração.
+
+❤️❤️❤️
+</div>
+</div>
+<span class="page-number">Fim</span>
+</div>
+
+<div class="controls">
+<button onclick="prevPage()">⬅ Anterior</button>
+<button onclick="nextPage()">Próxima ➡</button>
+</div>
+
+</div>
+
+<script>
+const pages=document.querySelectorAll('.page');
+let current=0;
+
+function showPage(index){
+pages.forEach(p=>p.classList.remove('active'));
+pages[index].classList.add('active');
+
+if(index===pages.length-1){
+for(let i=0;i<80;i++){
+setTimeout(createHeart,i*100);
+}
+}
+}
+
+function nextPage(){
+if(current<pages.length-1){
+current++;
+showPage(current);
+}
+}
+
+function prevPage(){
+if(current>0){
+current--;
+showPage(current);
+}
+}
+
+function createHeart(){
+const heart=document.createElement('div');
+heart.className='heart';
+heart.innerHTML='❤️';
+heart.style.left=Math.random()*100+'vw';
+heart.style.fontSize=(20+Math.random()*30)+'px';
+document.getElementById('hearts').appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+}
+
+setInterval(createHeart,1200);
+</script>
+
+</body>
+</html>
